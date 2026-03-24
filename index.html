@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform Wangige - Digital Village Initiative</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <!-- Background -->
+    <div class="bg-animation"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="brand">Transform Wangige</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Join Us</a></li>
+        </ul>
+        <div class="mobile-menu" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="floating-cards">
+            <div class="float-card"><div style="font-size:2.4rem;">🤖</div><div style="font-size:0.95rem;opacity:0.9;">AI Mastery</div></div>
+            <div class="float-card"><div style="font-size:2.4rem;">💻</div><div style="font-size:0.95rem;opacity:0.9;">Web Dev</div></div>
+            <div class="float-card"><div style="font-size:2.4rem;">₿</div><div style="font-size:0.95rem;opacity:0.9;">Crypto & Blockchain</div></div>
+        </div>
+
+        <div class="hero-content">
+            <!--<div class="hero-badge">🚀 Kiambu County's First Digital Village</div> -->
+            <h1>
+                <span>Let's Transform</span>
+                <span id="dynamic-text">Wangige</span>
+            </h1>
+            <p>From challenges to opportunities. We're building a future where Wangige's youth lead in technology, innovation, and digital excellence.</p>
+            <div class="cta-group">
+                <a href="#programs" class="btn btn-primary">Start Learning</a>
+                <a href="#vision" class="btn btn-secondary">Our Vision</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card reveal">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Youth to Train</div>
+            </div>
+            <div class="stat-card reveal">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Tech Mentors</div>
+            </div>
+            <div class="stat-card reveal">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">Digital Jobs Created</div>
+            </div>
+            <div class="stat-card reveal">
+                <div class="stat-number" data-target="1">0</div>
+                <div class="stat-label">Village Transformed</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision -->
+    <section class="vision" id="vision">
+        <div class="section-header reveal">
+            <h2>Building Wangige's Digital Future</h2>
+            <p>We're not just teaching skills — we're transforming mindsets and creating real pathways out of poverty through technology.</p>
+        </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" style="padding: 2rem 5% 6rem 5%;">
+        <div class="vision-grid">
+            <div class="vision-card reveal">
+                <div class="vision-icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>Prompt engineering, machine learning basics, and the tools shaping tomorrow’s jobs.</p>
+            </div>
+            <div class="vision-card reveal">
+                <div class="vision-icon">🌐</div>
+                <h3>Web Design & Development</h3>
+                <p>HTML, CSS, JavaScript, React — skills that open global opportunities.</p>
+            </div>
+            <div class="vision-card reveal">
+                <div class="vision-icon">₿</div>
+                <h3>Blockchain & Crypto</h3>
+                <p>Financial literacy in the digital age — DeFi, smart contracts, and safe digital assets.</p>
+            </div>
+            <div class="vision-card reveal">
+                <div class="vision-icon">📱</div>
+                <h3>Digital Entrepreneurship</h3>
+                <p>Freelancing, remote work, and building startups from Wangige to the world.</p>
+            </div>
+            <div class="vision-card reveal">
+                <div class="vision-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Design thinking and creating intuitive, beautiful digital experiences.</p>
+            </div>
+            <div class="vision-card reveal">
+                <div class="vision-icon">📊</div>
+                <h3>Data Analytics</h3>
+                <p>Turning raw data into powerful business insights and stories.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="section-header reveal">
+            <h2>Our Wangige</h2>
+            <p>The beauty and potential of our home. This is where the transformation begins.</p>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item reveal">
+                <img src="https://kimi-web-img.moonshot.cn/img/a0.muscache.com/0e39787d9de3beb33ef5ce9a44869651c136a4d7.jpeg" alt="Wangige Village View">
+                <div class="gallery-overlay">
+                    <h3>Wangige Village</h3>
+                    <p>Our starting point</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://kimi-web-img.moonshot.cn/img/upload.wikimedia.org/94ab03ba7bb0bbd1fee7df69a1f4dca4ff7668a4.jpg" alt="Wangige Market">
+                <div class="gallery-overlay">
+                    <h3>Wangige Market</h3>
+                    <p>Where community thrives</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://kimi-web-img.moonshot.cn/img/ak-d.tripcdn.com/0abf3bf0210a8ef756cf7f49b6f34a720bc72630.jpg" alt="Wangige Scenery">
+                <div class="gallery-overlay">
+                    <h3>Our Environment</h3>
+                    <p>Beauty surrounds us</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+        <div class="cta-content reveal" style="max-width:720px; margin:0 auto;">
+            <h2>Ready to Transform?</h2>
+            <p>Whether you're a youth ready to learn, a mentor, or a supporter — join the movement today.</p>
+            <div class="cta-group">
+                <button class="btn btn-primary" onclick="showModal()">Join the Movement</button>
+                <button class="btn btn-secondary" onclick="showDonate()">Support Us</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Transform Wangige Initiative.</p>
+        <p style="margin-top: 0.6rem; font-size: 0.95rem;">From Wangige to the World 🌍</p>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
